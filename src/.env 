@@ -1,0 +1,7 @@
+PORT=3000
+NODE_ENV=development
+DB_HOST=db
+DB_PORT=5432
+DB_NAME=tienda_db
+DB_USER=admin
+DB_PASSWORD=admin123
